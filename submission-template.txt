@@ -1,0 +1,14 @@
+TechBuddy Labs - Web Developer Practical Submission
+
+1. Name: <YOUR FULL NAME>
+   Unstop Registered Email: <YOUR UNSTOP EMAIL>
+
+2. Live Hosted URL: <https://YOUR-LIVE-URL>
+
+3. GitHub Repository: <https://github.com/YOUR-USERNAME/YOUR-REPO>
+
+4. Note on tech stack and approach:
+Plain HTML5, modern CSS (custom properties, Grid/Flexbox, mobile-first) and vanilla JavaScript, with no frameworks or external requests, so it loads fast and has nothing to break.
+Design built on TechBuddy's own identity: a rebuilt SVG logo and an interactive hero where the services orbit the TBL core and each one links to its section.
+Includes a Light/Dark toggle that remembers your choice, a validated contact form (Web3Forms) with loading, success and error states, and a self-hosted font.
+Responsive from 375px up, keyboard accessible, and respects reduced-motion settings.

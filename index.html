@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechBuddy Labs | From Vision To Reality</title>
+  <meta name="description" content="TechBuddy Labs is a Bhopal-based studio building secure, scalable websites, Android apps, SaaS and software, plus a practical coding academy.">
+  <meta name="theme-color" content="#080b10">
+  <meta property="og:title" content="TechBuddy Labs | From Vision To Reality">
+  <meta property="og:description" content="Secure, scalable websites, apps and software, built by a Bhopal studio you can talk to.">
+  <meta property="og:type" content="website">
+  <!-- After deploying, replace YOUR-SITE.vercel.app with your real address so link previews show the image -->
+  <meta property="og:image" content="https://YOUR-SITE.vercel.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme-init.js"></script>
+</head>
+<body>
+  <!-- Logo parts defined once, reused with <use> -->
+  <svg class="defs" aria-hidden="true">
+    <defs>
+      <linearGradient id="tbl-g" x1="0" y1="1" x2="1" y2="0">
+        <stop class="s-a" offset="0" stop-opacity=".3"/>
+        <stop class="s-a" offset=".45"/>
+        <stop class="s-b" offset="1"/>
+      </linearGradient>
+      <g id="tbl-letters" transform="translate(17.5 0) skewX(-14)">
+        <path d="M20 40h60v18H59v42H41V58H20z"/>
+        <path fill-rule="evenodd" d="M88 40h38q18 0 18 14 0 12-10 16 14 4 14 16 0 14-20 14H88zM106 54v9h14q8 0 8-4.500T120 54zM106 76v11h16q8 0 8-5.500T122 76z"/>
+        <path d="M156 40h18v46h36v14h-54z"/>
+      </g>
+    </defs>
+    <symbol id="tbl" viewBox="0 0 230 140">
+      <ellipse cx="115" cy="70" rx="112" ry="30" transform="rotate(-20 115 70)" fill="none" stroke="url(#tbl-g)" stroke-width="5"/>
+      <use href="#tbl-letters" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="TechBuddy Labs home">
+        <svg class="logo" aria-hidden="true"><use href="#tbl"/></svg>
+        <span>TechBuddy Labs</span>
+      </a>
+      <nav id="nav" class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#beyond">Academy &amp; Ventures</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-sm nav-cta" href="#contact">Start a project</a>
+      </nav>
+      <div class="actions">
+        <button id="theme" class="icon-btn" type="button" aria-label="Switch to dark mode" title="Toggle theme">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg>
+        </button>
+        <button id="menu" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="top">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>From Vision<br>To Reality</h1>
+          <p class="lead">We design and build websites, apps and software that are secure from the first line of code and ready to scale.</p>
+          <div class="cta">
+            <a class="btn" href="#contact">Start a project</a>
+            <a class="link-light" href="#services">See our services</a>
+          </div>
+          <p class="trust">A registered MSME studio in Bhopal. You own the code we build for you.</p>
+        </div>
+
+        <svg id="orbit" class="orbit" viewBox="0 0 600 600" role="group" aria-label="Our services orbiting the TBL core. Select one to jump to it." focusable="false">
+          <circle cx="300" cy="300" r="288" class="o-outer"/>
+          <ellipse class="o-ring" pathLength="1" cx="300" cy="300" rx="262" ry="92" transform="rotate(-30 300 300)"/>
+          <ellipse class="o-ring" pathLength="1" cx="300" cy="300" rx="262" ry="92" transform="rotate(30 300 300)"/>
+          <ellipse class="o-ring" pathLength="1" cx="300" cy="300" rx="262" ry="92" transform="rotate(90 300 300)"/>
+          <g id="nodes"></g>
+          <g class="core">
+            <circle cx="300" cy="300" r="72" class="o-core"/>
+            <use href="#tbl-letters" class="o-letters" transform="translate(247 268) scale(.46)"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </div>
+
+  <main id="main">
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <h2 class="sec-title">Everything your product needs, from first idea to launch</h2>
+
+        <ul class="rows">
+          <li class="row" id="svc-web"><h3>Web Development</h3><p>Fast, responsive websites and web apps built with clean, maintainable code.</p></li>
+          <li class="row" id="svc-android"><h3>Android Development</h3><p>Smooth, reliable Android apps, from first prototype to Play Store launch.</p></li>
+          <li class="row" id="svc-saas"><h3>SaaS Development</h3><p>Subscription-ready platforms designed to grow with your users.</p></li>
+          <li class="row" id="svc-custom"><h3>Custom Software</h3><p>Tailored tools and integrations that fit how your business actually works.</p></li>
+          <li class="row" id="svc-ai"><h3>AI &amp; Automation</h3><p>AI-powered features and automated workflows, from document analysis to WhatsApp and business process automation.</p></li>
+          <li class="row" id="svc-content"><h3>Enterprise Content Management</h3><p>Structured systems to create, store and govern documents and content.</p></li>
+          <li class="row" id="svc-testing"><h3>Software Testing</h3><p>Manual and automated QA, so every release ships with confidence.</p></li>
+          <li class="row" id="svc-security"><h3>Cybersecurity</h3><p>Secure-by-default practices, reviews and hardening for your products.</p></li>
+          <li class="row" id="svc-research"><h3>Market Research</h3><p>Data-driven insight to validate ideas before you build them.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section id="approach" class="section tint">
+      <div class="wrap">
+        <h2 class="sec-title">Four ways we help ideas take off</h2>
+
+        <ul class="pillars">
+          <li><p class="verb">Grow</p><h3>Startups</h3><p>We help early-stage ideas grow into real, working products.</p></li>
+          <li><p class="verb">Innovate</p><h3>Incubation</h3><p>Hands-on support to take a concept from sketch to launch.</p></li>
+          <li><p class="verb">Explore</p><h3>Research</h3><p>Exploring emerging tech such as AI and automation.</p></li>
+          <li><p class="verb">Learn</p><h3>Blogs</h3><p>Practical technology education and fresh insights.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ACADEMY & VENTURES -->
+    <section id="beyond" class="section">
+      <div class="wrap">
+        <h2 class="sec-title">More than client work</h2>
+
+        <div class="beyond">
+          <article>
+            <h3>TBL Academy</h3>
+            <p>Practical coding courses with the full syllabus, duration and fees shown upfront, and certificates anyone can verify online.</p>
+            <a class="big-link" href="https://www.techbuddylabs.in/Academy/" target="_blank" rel="noopener noreferrer">Explore the Academy<span class="sr"> (opens in a new tab)</span></a>
+          </article>
+          <article>
+            <h3>Ventures</h3>
+            <p>Original products we build in-house and test on real business workflows. HackathonPilot, a hackathon platform for students, is live now.</p>
+            <a class="big-link" href="https://hackathonpilot.in/" target="_blank" rel="noopener noreferrer">Visit HackathonPilot<span class="sr"> (opens in a new tab)</span></a>
+            <a class="small-link" href="https://www.techbuddylabs.in/startups.php" target="_blank" rel="noopener noreferrer">See all ventures<span class="sr"> (opens in a new tab)</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section tint">
+      <div class="wrap contact">
+        <div class="contact-copy">
+          <h2 class="sec-title">Got an idea? Tell us about it.</h2>
+          <p class="sub">Share what you want to build and what success looks like. We'll read every message.</p>
+          <p class="alt-contact">Prefer email? <a href="mailto:support@techbuddylabs.in">support@techbuddylabs.in</a></p>
+          <p class="alt-contact">Or find us on <a href="https://www.linkedin.com/company/techbuddy-labs/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr"> (opens in a new tab)</span></a></p>
+        </div>
+
+        <form id="form" class="form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2">
+            <p class="err" id="name-err" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+            <p class="err" id="email-err" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="message">What are you looking to build?</label>
+            <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+            <p class="err" id="message-err" role="alert"></p>
+          </div>
+          <!-- Honeypot: real users never see or fill this -->
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="send-row">
+            <button id="send" class="btn btn-solid" type="submit">Send message</button>
+            <p id="status" class="status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <a class="brand" href="#home" aria-label="Back to top">
+        <svg class="logo" aria-hidden="true"><use href="#tbl"/></svg>
+        <span>TechBuddy Labs</span>
+      </a>
+      <p>Building the Future Through Technology<br>Bhopal, Madhya Pradesh, India</p>
+      <p><a href="https://www.linkedin.com/company/techbuddy-labs/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr"> (opens in a new tab)</span></a> &nbsp; &copy; 2026 TechBuddy Labs</p>
+    </div>
+  </footer>
+
+  <!-- Floating helpers: Start a project (phones) and Back to top (desktop) -->
+  <a id="float-cta" class="btn float-cta" href="#contact">Start a project</a>
+  <a id="to-top" class="to-top" href="#home" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </a>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
